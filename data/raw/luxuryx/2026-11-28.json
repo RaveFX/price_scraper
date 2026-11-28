@@ -69,15 +69,15 @@
         "title": "Samsung Galaxy S26 Ultra",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 330000.0,
-        "max_price": 583500.0,
+        "min_price": 335000.0,
+        "max_price": 588500.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/samsung-galaxy-s26-ultra-price-in-sri-lanka",
         "variants": [
             {
                 "id": 1215,
-                "price": 330000.0,
-                "quantity": 1,
+                "price": 335000.0,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -87,7 +87,7 @@
             },
             {
                 "id": 1216,
-                "price": 330000.0,
+                "price": 335000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -98,7 +98,7 @@
             },
             {
                 "id": 1217,
-                "price": 330000.0,
+                "price": 335000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -109,7 +109,7 @@
             },
             {
                 "id": 1218,
-                "price": 330000.0,
+                "price": 335000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -120,7 +120,7 @@
             },
             {
                 "id": 1219,
-                "price": 330000.0,
+                "price": 335000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -131,7 +131,7 @@
             },
             {
                 "id": 1220,
-                "price": 330000.0,
+                "price": 335000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -142,7 +142,7 @@
             },
             {
                 "id": 1226,
-                "price": 390000.0,
+                "price": 395000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -153,8 +153,8 @@
             },
             {
                 "id": 1227,
-                "price": 390000.0,
-                "quantity": 7,
+                "price": 395000.0,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -164,8 +164,8 @@
             },
             {
                 "id": 1228,
-                "price": 390000.0,
-                "quantity": 2,
+                "price": 395000.0,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -175,7 +175,7 @@
             },
             {
                 "id": 1229,
-                "price": 390000.0,
+                "price": 395000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -186,7 +186,7 @@
             },
             {
                 "id": 1230,
-                "price": 390000.0,
+                "price": 395000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -197,7 +197,7 @@
             },
             {
                 "id": 1232,
-                "price": 390000.0,
+                "price": 395000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -208,7 +208,7 @@
             },
             {
                 "id": 1318,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -219,7 +219,7 @@
             },
             {
                 "id": 1319,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -230,7 +230,7 @@
             },
             {
                 "id": 1320,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -241,7 +241,7 @@
             },
             {
                 "id": 1321,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -252,7 +252,7 @@
             },
             {
                 "id": 1322,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -263,7 +263,7 @@
             },
             {
                 "id": 1323,
-                "price": 583500.0,
+                "price": 588500.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -278,25 +278,14 @@
         "title": "Samsung Galaxy S25 Ultra",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 277000.0,
-        "max_price": 299000.0,
+        "min_price": 284000.0,
+        "max_price": 304000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/sumsung-galaxy-s25-ultra",
         "variants": [
             {
-                "id": 479,
-                "price": 277000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "12 GB",
-                    "storage": "256 GB",
-                    "color": "Titanium Whitesilver"
-                }
-            },
-            {
                 "id": 476,
-                "price": 279000.0,
+                "price": 284000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -307,8 +296,8 @@
             },
             {
                 "id": 477,
-                "price": 279000.0,
-                "quantity": 1,
+                "price": 284000.0,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -318,8 +307,8 @@
             },
             {
                 "id": 478,
-                "price": 279000.0,
-                "quantity": 1,
+                "price": 284000.0,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -328,8 +317,19 @@
                 }
             },
             {
+                "id": 479,
+                "price": 284000.0,
+                "quantity": 1,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "12 GB",
+                    "storage": "256 GB",
+                    "color": "Titanium Whitesilver"
+                }
+            },
+            {
                 "id": 1548,
-                "price": 299000.0,
+                "price": 304000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -340,8 +340,8 @@
             },
             {
                 "id": 1875,
-                "price": 299000.0,
-                "quantity": 3,
+                "price": 304000.0,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -351,7 +351,7 @@
             },
             {
                 "id": 480,
-                "price": 299000.0,
+                "price": 304000.0,
                 "quantity": 4,
                 "in_stock": true,
                 "specifications": {
@@ -362,7 +362,7 @@
             },
             {
                 "id": 481,
-                "price": 299000.0,
+                "price": 304000.0,
                 "quantity": 9,
                 "in_stock": true,
                 "specifications": {
@@ -377,14 +377,14 @@
         "title": "Samsung Galaxy S26+",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 293000.0,
-        "max_price": 293000.0,
+        "min_price": 298000.0,
+        "max_price": 298000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/samsung-galaxy-s26-plus-5g",
         "variants": [
             {
                 "id": 1491,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -395,7 +395,7 @@
             },
             {
                 "id": 1492,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -406,7 +406,7 @@
             },
             {
                 "id": 1493,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -417,7 +417,7 @@
             },
             {
                 "id": 1494,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -428,7 +428,7 @@
             },
             {
                 "id": 1495,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -439,7 +439,7 @@
             },
             {
                 "id": 1496,
-                "price": 293000.0,
+                "price": 298000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -454,14 +454,14 @@
         "title": "Samsung Galaxy S26",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 244000.0,
-        "max_price": 244000.0,
+        "min_price": 249000.0,
+        "max_price": 249000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/samsung-galaxy-s26-price-sri-lanka",
         "variants": [
             {
                 "id": 1351,
-                "price": 244000.0,
+                "price": 249000.0,
                 "quantity": 5,
                 "in_stock": true,
                 "specifications": {
@@ -472,7 +472,7 @@
             },
             {
                 "id": 1352,
-                "price": 244000.0,
+                "price": 249000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -483,7 +483,7 @@
             },
             {
                 "id": 1353,
-                "price": 244000.0,
+                "price": 249000.0,
                 "quantity": 3,
                 "in_stock": true,
                 "specifications": {
@@ -494,7 +494,7 @@
             },
             {
                 "id": 1354,
-                "price": 244000.0,
+                "price": 249000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -505,7 +505,7 @@
             },
             {
                 "id": 1355,
-                "price": 244000.0,
+                "price": 249000.0,
                 "quantity": 3,
                 "in_stock": true,
                 "specifications": {
@@ -516,8 +516,8 @@
             },
             {
                 "id": 1356,
-                "price": 244000.0,
-                "quantity": 5,
+                "price": 249000.0,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -531,14 +531,14 @@
         "title": "Samsung Galaxy S25 FE",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 166000.0,
-        "max_price": 177000.0,
+        "min_price": 171000.0,
+        "max_price": 182000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/samsung-galaxy-s25-fe-price-sri-lanka",
         "variants": [
             {
                 "id": 2095,
-                "price": 166000.0,
+                "price": 171000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -549,7 +549,7 @@
             },
             {
                 "id": 2096,
-                "price": 166000.0,
+                "price": 171000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -560,7 +560,7 @@
             },
             {
                 "id": 1325,
-                "price": 177000.0,
+                "price": 182000.0,
                 "quantity": 3,
                 "in_stock": true,
                 "specifications": {
@@ -571,8 +571,8 @@
             },
             {
                 "id": 1326,
-                "price": 177000.0,
-                "quantity": 4,
+                "price": 182000.0,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -582,8 +582,8 @@
             },
             {
                 "id": 1327,
-                "price": 177000.0,
-                "quantity": 2,
+                "price": 182000.0,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -593,7 +593,7 @@
             },
             {
                 "id": 1328,
-                "price": 177000.0,
+                "price": 182000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -608,15 +608,15 @@
         "title": "Samsung Galaxy S25",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 204000.0,
-        "max_price": 204000.0,
+        "min_price": 209000.0,
+        "max_price": 209000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/galaxy-s25-price-in-sri-lanka",
         "variants": [
             {
                 "id": 575,
-                "price": 204000.0,
-                "quantity": 2,
+                "price": 209000.0,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -626,7 +626,7 @@
             },
             {
                 "id": 576,
-                "price": 204000.0,
+                "price": 209000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -637,7 +637,7 @@
             },
             {
                 "id": 577,
-                "price": 204000.0,
+                "price": 209000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -648,7 +648,7 @@
             },
             {
                 "id": 578,
-                "price": 204000.0,
+                "price": 209000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -659,8 +659,8 @@
             },
             {
                 "id": 1500,
-                "price": 204000.0,
-                "quantity": 5,
+                "price": 209000.0,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -682,7 +682,7 @@
             {
                 "id": 1133,
                 "price": 43000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "4 GB",
@@ -726,7 +726,7 @@
             {
                 "id": 1137,
                 "price": 58000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "6 GB",
@@ -1540,7 +1540,7 @@
             {
                 "id": 2078,
                 "price": 122000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "6GB",
@@ -1969,7 +1969,7 @@
             {
                 "id": 1261,
                 "price": 434000.0,
-                "quantity": 3,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2024,7 +2024,7 @@
             {
                 "id": 1266,
                 "price": 555500.0,
-                "quantity": 3,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2046,7 +2046,7 @@
             {
                 "id": 1267,
                 "price": 648500.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2079,7 +2079,7 @@
             {
                 "id": 1270,
                 "price": 648500.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2101,7 +2101,7 @@
             {
                 "id": 1271,
                 "price": 509000.0,
-                "quantity": 1,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2112,7 +2112,7 @@
             {
                 "id": 1272,
                 "price": 509000.0,
-                "quantity": 1,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2134,7 +2134,7 @@
             {
                 "id": 1274,
                 "price": 509000.0,
-                "quantity": 1,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2145,7 +2145,7 @@
             {
                 "id": 1275,
                 "price": 644500.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2244,7 +2244,7 @@
             {
                 "id": 1251,
                 "price": 259000.0,
-                "quantity": 8,
+                "quantity": 7,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -2288,7 +2288,7 @@
             {
                 "id": 1255,
                 "price": 297000.0,
-                "quantity": 5,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -2321,7 +2321,7 @@
             {
                 "id": 1256,
                 "price": 304000.0,
-                "quantity": 8,
+                "quantity": 10,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -2376,7 +2376,7 @@
             {
                 "id": 1029,
                 "price": 696000.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2387,7 +2387,7 @@
             {
                 "id": 1285,
                 "price": 772000.0,
-                "quantity": 2,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2453,7 +2453,7 @@
             {
                 "id": 2100,
                 "price": 783500.0,
-                "quantity": 6,
+                "quantity": 7,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2475,7 +2475,7 @@
             {
                 "id": 2104,
                 "price": 845500.0,
-                "quantity": 3,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2497,7 +2497,7 @@
             {
                 "id": 2108,
                 "price": 907000.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "32 GB",
@@ -2596,7 +2596,7 @@
             {
                 "id": 1247,
                 "price": 860500.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2607,7 +2607,7 @@
             {
                 "id": 1248,
                 "price": 860500.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2706,7 +2706,7 @@
             {
                 "id": 1240,
                 "price": 1237000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "48 GB",
@@ -2805,7 +2805,7 @@
             {
                 "id": 2032,
                 "price": 385000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16GB",
