@@ -242,6 +242,28 @@
         ]
     },
     {
+        "title": "Belkin ScreenForce InvisiGlass Anti-Reflective Screen Protector for iPhone 17/18 Pro/Max (2 Pack)",
+        "brand": "Apple",
+        "category": "Android",
+        "min_price": 4499.0,
+        "max_price": 4499.0,
+        "in_stock": true,
+        "url": "https://www.simplytek.lk/products/belkin-screenforce-invisiglass-anti-reflective-screen-protector-for-iphone-17-18-pro-max-2-pack",
+        "variants": [
+            {
+                "id": "68344723013951",
+                "price": 4499.0,
+                "quantity": 5,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "Standard",
+                    "storage": "Standard",
+                    "color": "iPhone 18 Pro"
+                }
+            }
+        ]
+    },
+    {
         "title": "Redmi Note 17 Smartphone (4G)",
         "brand": "Xiaomi",
         "category": "Android",
@@ -267,14 +289,14 @@
         "title": "Honor X5d Plus Smartphone",
         "brand": "Other",
         "category": "Android",
-        "min_price": 64999.0,
-        "max_price": 64999.0,
+        "min_price": 61749.0,
+        "max_price": 61749.0,
         "in_stock": true,
         "url": "https://www.simplytek.lk/products/honor-x5d-plus-smartphone-4gb-ram-128gb-rom",
         "variants": [
             {
                 "id": "54607748071743",
-                "price": 64999.0,
+                "price": 61749.0,
                 "quantity": 5,
                 "in_stock": true,
                 "specifications": {
@@ -303,28 +325,6 @@
                     "ram": "Standard",
                     "storage": "Standard",
                     "color": "iPhone 17 Pro"
-                }
-            }
-        ]
-    },
-    {
-        "title": "Belkin ScreenForce InvisiGlass Anti-Reflective Screen Protector for iPhone 17/18 Pro/Max (2 Pack)",
-        "brand": "Apple",
-        "category": "Android",
-        "min_price": 4499.0,
-        "max_price": 4499.0,
-        "in_stock": true,
-        "url": "https://www.simplytek.lk/products/belkin-screenforce-invisiglass-anti-reflective-screen-protector-for-iphone-17-18-pro-max-2-pack",
-        "variants": [
-            {
-                "id": "68344723013951",
-                "price": 4499.0,
-                "quantity": 5,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "Standard",
-                    "storage": "Standard",
-                    "color": "iPhone 18 Pro"
                 }
             }
         ]
@@ -465,14 +465,14 @@
         "title": "Honor X5d Smartphone",
         "brand": "Other",
         "category": "Android",
-        "min_price": 58999.0,
-        "max_price": 58999.0,
+        "min_price": 55999.0,
+        "max_price": 55999.0,
         "in_stock": true,
         "url": "https://www.simplytek.lk/products/honor-x5d-4gb-ram-64gb-rom",
         "variants": [
             {
                 "id": "54607112110399",
-                "price": 58999.0,
+                "price": 55999.0,
                 "quantity": 5,
                 "in_stock": true,
                 "specifications": {
@@ -707,14 +707,14 @@
         "title": "HONOR X6C 4G Smartphone",
         "brand": "Other",
         "category": "Android",
-        "min_price": 49999.0,
-        "max_price": 49999.0,
+        "min_price": 69999.0,
+        "max_price": 69999.0,
         "in_stock": true,
         "url": "https://www.simplytek.lk/products/honor-x6c-4g-smartphone",
         "variants": [
             {
                 "id": "51536615211327",
-                "price": 49999.0,
+                "price": 69999.0,
                 "quantity": 5,
                 "in_stock": true,
                 "specifications": {
@@ -1518,6 +1518,28 @@
         ]
     },
     {
+        "title": "Infinix Note 60 Smartphone",
+        "brand": "Infinix",
+        "category": "Android",
+        "min_price": 132999.0,
+        "max_price": 132999.0,
+        "in_stock": true,
+        "url": "https://www.simplytek.lk/products/infinix-note-60-smartphone",
+        "variants": [
+            {
+                "id": "52956185985343",
+                "price": 132999.0,
+                "quantity": 5,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "8 GB",
+                    "storage": "Standard",
+                    "color": "Black"
+                }
+            }
+        ]
+    },
+    {
         "title": "TCL 605 SmartPhone",
         "brand": "Other",
         "category": "Android",
@@ -1621,28 +1643,6 @@
                 "in_stock": true,
                 "specifications": {
                     "ram": "6 GB",
-                    "storage": "Standard",
-                    "color": "Black"
-                }
-            }
-        ]
-    },
-    {
-        "title": "Infinix Note 60 Smartphone",
-        "brand": "Infinix",
-        "category": "Android",
-        "min_price": 132999.0,
-        "max_price": 132999.0,
-        "in_stock": true,
-        "url": "https://www.simplytek.lk/products/infinix-note-60-smartphone",
-        "variants": [
-            {
-                "id": "52956185985343",
-                "price": 132999.0,
-                "quantity": 5,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "8 GB",
                     "storage": "Standard",
                     "color": "Black"
                 }
