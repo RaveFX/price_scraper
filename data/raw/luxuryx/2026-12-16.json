@@ -77,7 +77,7 @@
             {
                 "id": 1215,
                 "price": 345000.0,
-                "quantity": 1,
+                "quantity": 8,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -88,7 +88,7 @@
             {
                 "id": 1216,
                 "price": 345000.0,
-                "quantity": 5,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -99,7 +99,7 @@
             {
                 "id": 1217,
                 "price": 345000.0,
-                "quantity": 3,
+                "quantity": 10,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -165,7 +165,7 @@
             {
                 "id": 1228,
                 "price": 395000.0,
-                "quantity": 5,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -278,14 +278,14 @@
         "title": "Samsung Galaxy S25 Ultra",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 290000.0,
+        "min_price": 299000.0,
         "max_price": 309000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/sumsung-galaxy-s25-ultra",
         "variants": [
             {
                 "id": 476,
-                "price": 290000.0,
+                "price": 299000.0,
                 "quantity": 4,
                 "in_stock": true,
                 "specifications": {
@@ -296,7 +296,7 @@
             },
             {
                 "id": 477,
-                "price": 290000.0,
+                "price": 299000.0,
                 "quantity": 10,
                 "in_stock": true,
                 "specifications": {
@@ -307,8 +307,8 @@
             },
             {
                 "id": 478,
-                "price": 290000.0,
-                "quantity": 7,
+                "price": 299000.0,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -318,7 +318,7 @@
             },
             {
                 "id": 479,
-                "price": 290000.0,
+                "price": 299000.0,
                 "quantity": 1,
                 "in_stock": true,
                 "specifications": {
@@ -363,7 +363,7 @@
             {
                 "id": 481,
                 "price": 309000.0,
-                "quantity": 7,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -462,7 +462,7 @@
             {
                 "id": 1351,
                 "price": 249000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -495,7 +495,7 @@
             {
                 "id": 1354,
                 "price": 249000.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -583,7 +583,7 @@
             {
                 "id": 1327,
                 "price": 189000.0,
-                "quantity": 5,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1914,7 +1914,7 @@
             {
                 "id": 1251,
                 "price": 249000.0,
-                "quantity": 9,
+                "quantity": 8,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1936,7 +1936,7 @@
             {
                 "id": 1253,
                 "price": 249000.0,
-                "quantity": 7,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1969,7 +1969,7 @@
             {
                 "id": 1256,
                 "price": 289000.0,
-                "quantity": 3,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -2005,15 +2005,15 @@
         "title": "MacBook Air 13 inch M5 Chip",
         "brand": "Apple",
         "category": "Macbook",
-        "min_price": 419000.0,
+        "min_price": 423000.0,
         "max_price": 599000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/macbook-air-m5-price-in-sri-lanka",
         "variants": [
             {
                 "id": 1259,
-                "price": 419000.0,
-                "quantity": 33,
+                "price": 423000.0,
+                "quantity": 29,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2023,8 +2023,8 @@
             },
             {
                 "id": 1260,
-                "price": 419000.0,
-                "quantity": 1,
+                "price": 423000.0,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2034,8 +2034,8 @@
             },
             {
                 "id": 1261,
-                "price": 419000.0,
-                "quantity": 2,
+                "price": 423000.0,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2045,8 +2045,8 @@
             },
             {
                 "id": 1262,
-                "price": 419000.0,
-                "quantity": 8,
+                "price": 423000.0,
+                "quantity": 14,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2057,7 +2057,7 @@
             {
                 "id": 1263,
                 "price": 529000.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2090,7 +2090,7 @@
             {
                 "id": 1266,
                 "price": 529000.0,
-                "quantity": 2,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2112,7 +2112,7 @@
             {
                 "id": 1267,
                 "price": 599000.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2134,7 +2134,7 @@
             {
                 "id": 1269,
                 "price": 599000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2145,7 +2145,7 @@
             {
                 "id": 1270,
                 "price": 599000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2167,7 +2167,7 @@
             {
                 "id": 1271,
                 "price": 494000.0,
-                "quantity": 10,
+                "quantity": 9,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2420,7 +2420,7 @@
             {
                 "id": 1029,
                 "price": 639000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2761,7 +2761,7 @@
             {
                 "id": 2104,
                 "price": 799000.0,
-                "quantity": 5,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2783,7 +2783,7 @@
             {
                 "id": 2108,
                 "price": 879000.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "32 GB",
@@ -2816,7 +2816,7 @@
             {
                 "id": 1248,
                 "price": 885000.0,
-                "quantity": 7,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -3003,7 +3003,7 @@
             {
                 "id": 2031,
                 "price": 309000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16GB",
@@ -3047,7 +3047,7 @@
             {
                 "id": 304,
                 "price": 285000.0,
-                "quantity": 1,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",

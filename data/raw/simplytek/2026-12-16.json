@@ -198,28 +198,6 @@
         ]
     },
     {
-        "title": "OnePlus Nord CE5 Smartphone",
-        "brand": "OnePlus",
-        "category": "Android",
-        "min_price": 141499.0,
-        "max_price": 141499.0,
-        "in_stock": true,
-        "url": "https://www.simplytek.lk/products/oneplus-nord-ce5-smartphone",
-        "variants": [
-            {
-                "id": "51453501735231",
-                "price": 141499.0,
-                "quantity": 5,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "8 GB",
-                    "storage": "Standard",
-                    "color": "Black"
-                }
-            }
-        ]
-    },
-    {
         "title": "Xiaomi Mi 17T Smartphone",
         "brand": "Xiaomi",
         "category": "Android",
@@ -237,6 +215,28 @@
                     "ram": "12 GB",
                     "storage": "Standard",
                     "color": "Purple"
+                }
+            }
+        ]
+    },
+    {
+        "title": "OnePlus Nord CE5 Smartphone",
+        "brand": "OnePlus",
+        "category": "Android",
+        "min_price": 141499.0,
+        "max_price": 141499.0,
+        "in_stock": true,
+        "url": "https://www.simplytek.lk/products/oneplus-nord-ce5-smartphone",
+        "variants": [
+            {
+                "id": "51453501735231",
+                "price": 141499.0,
+                "quantity": 5,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "8 GB",
+                    "storage": "Standard",
+                    "color": "Black"
                 }
             }
         ]
