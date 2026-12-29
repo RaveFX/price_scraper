@@ -77,7 +77,7 @@
             {
                 "id": 1215,
                 "price": 365000.0,
-                "quantity": 8,
+                "quantity": 14,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -88,7 +88,7 @@
             {
                 "id": 1216,
                 "price": 365000.0,
-                "quantity": 4,
+                "quantity": 9,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -99,7 +99,7 @@
             {
                 "id": 1217,
                 "price": 365000.0,
-                "quantity": 1,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -165,7 +165,7 @@
             {
                 "id": 1228,
                 "price": 415000.0,
-                "quantity": 4,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -286,7 +286,7 @@
             {
                 "id": 476,
                 "price": 310000.0,
-                "quantity": 11,
+                "quantity": 10,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -297,7 +297,7 @@
             {
                 "id": 477,
                 "price": 310000.0,
-                "quantity": 4,
+                "quantity": 9,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -308,7 +308,7 @@
             {
                 "id": 478,
                 "price": 310000.0,
-                "quantity": 5,
+                "quantity": 12,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -352,7 +352,7 @@
             {
                 "id": 480,
                 "price": 340000.0,
-                "quantity": 3,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -363,7 +363,7 @@
             {
                 "id": 481,
                 "price": 340000.0,
-                "quantity": 12,
+                "quantity": 15,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -594,7 +594,7 @@
             {
                 "id": 1325,
                 "price": 189000.0,
-                "quantity": 7,
+                "quantity": 9,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -605,7 +605,7 @@
             {
                 "id": 1326,
                 "price": 189000.0,
-                "quantity": 2,
+                "quantity": 9,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -671,7 +671,7 @@
             {
                 "id": 577,
                 "price": 225000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -693,7 +693,7 @@
             {
                 "id": 1500,
                 "price": 225000.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -715,7 +715,7 @@
             {
                 "id": 1133,
                 "price": 46000.0,
-                "quantity": 8,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "4 GB",
@@ -781,7 +781,7 @@
             {
                 "id": 1136,
                 "price": 66500.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "6 GB",
@@ -809,83 +809,6 @@
                     "ram": "4 GB",
                     "storage": "128 GB",
                     "color": "Green"
-                }
-            }
-        ]
-    },
-    {
-        "title": "Samsung Galaxy A36",
-        "brand": "Samsung",
-        "category": "Android",
-        "min_price": 97000.0,
-        "max_price": 102000.0,
-        "in_stock": true,
-        "url": "https://luxuryx.lk/samsung-a36-price-in-sri-lanka",
-        "variants": [
-            {
-                "id": 1995,
-                "price": 97000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "6 GB",
-                    "storage": "128 GB",
-                    "color": "Black"
-                }
-            },
-            {
-                "id": 1996,
-                "price": 97000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "6 GB",
-                    "storage": "128 GB",
-                    "color": "White"
-                }
-            },
-            {
-                "id": 1997,
-                "price": 97000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "6 GB",
-                    "storage": "128 GB",
-                    "color": "Lavender"
-                }
-            },
-            {
-                "id": 596,
-                "price": 102000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "8 GB",
-                    "storage": "128 GB",
-                    "color": "Black"
-                }
-            },
-            {
-                "id": 597,
-                "price": 102000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "8 GB",
-                    "storage": "128 GB",
-                    "color": "White"
-                }
-            },
-            {
-                "id": 598,
-                "price": 102000.0,
-                "quantity": 1,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "8 GB",
-                    "storage": "128 GB",
-                    "color": "Lavender"
                 }
             }
         ]
@@ -957,7 +880,7 @@
             {
                 "id": 2010,
                 "price": 142000.0,
-                "quantity": 4,
+                "quantity": 7,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -968,7 +891,7 @@
             {
                 "id": 2011,
                 "price": 142000.0,
-                "quantity": 2,
+                "quantity": 8,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1001,7 +924,7 @@
             {
                 "id": 2014,
                 "price": 149000.0,
-                "quantity": 2,
+                "quantity": 1,
                 "in_stock": true,
                 "specifications": {
                     "ram": "12 GB",
@@ -1037,15 +960,26 @@
         "title": "Samsung Galaxy A08",
         "brand": "Samsung",
         "category": "Android",
-        "min_price": 49000.0,
+        "min_price": 0.0,
         "max_price": 49000.0,
         "in_stock": true,
         "url": "https://luxuryx.lk/samsung-galaxy-a08",
         "variants": [
             {
+                "id": 2309,
+                "price": 0.0,
+                "quantity": 31,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "6 GB",
+                    "storage": "128 GB",
+                    "color": "Silver"
+                }
+            },
+            {
                 "id": 2230,
                 "price": 49000.0,
-                "quantity": 3,
+                "quantity": 11,
                 "in_stock": true,
                 "specifications": {
                     "ram": "4 GB",
@@ -1540,7 +1474,7 @@
             {
                 "id": 2205,
                 "price": 87500.0,
-                "quantity": 2,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1551,7 +1485,7 @@
             {
                 "id": 2206,
                 "price": 87500.0,
-                "quantity": 2,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1870,6 +1804,61 @@
         ]
     },
     {
+        "title": "Google Pixel 9 Pro",
+        "brand": "Google",
+        "category": "Android",
+        "min_price": 280500.0,
+        "max_price": 280500.0,
+        "in_stock": true,
+        "url": "https://luxuryx.lk/google-pixel-9-pro-price-sri-lanka",
+        "variants": [
+            {
+                "id": 1312,
+                "price": 280500.0,
+                "quantity": 1,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "16 GB",
+                    "storage": "128 GB",
+                    "color": "Obsidian"
+                }
+            },
+            {
+                "id": 1313,
+                "price": 280500.0,
+                "quantity": 1,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "16 GB",
+                    "storage": "128 GB",
+                    "color": "rose quartz"
+                }
+            },
+            {
+                "id": 1314,
+                "price": 280500.0,
+                "quantity": 1,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "16 GB",
+                    "storage": "128 GB",
+                    "color": "Porcelain"
+                }
+            },
+            {
+                "id": 1315,
+                "price": 280500.0,
+                "quantity": 1,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "16 GB",
+                    "storage": "128 GB",
+                    "color": "Hazel"
+                }
+            }
+        ]
+    },
+    {
         "title": "MacBook Neo",
         "brand": "Apple",
         "category": "Macbook",
@@ -1881,7 +1870,7 @@
             {
                 "id": 1251,
                 "price": 259000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1903,7 +1892,7 @@
             {
                 "id": 1253,
                 "price": 259000.0,
-                "quantity": 1,
+                "quantity": 5,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1925,7 +1914,7 @@
             {
                 "id": 1255,
                 "price": 294000.0,
-                "quantity": 16,
+                "quantity": 20,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1936,7 +1925,7 @@
             {
                 "id": 1256,
                 "price": 294000.0,
-                "quantity": 1,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1947,7 +1936,7 @@
             {
                 "id": 1257,
                 "price": 294000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "8 GB",
@@ -1980,7 +1969,7 @@
             {
                 "id": 1259,
                 "price": 439000.0,
-                "quantity": 1,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -1991,7 +1980,7 @@
             {
                 "id": 1260,
                 "price": 439000.0,
-                "quantity": 1,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2002,7 +1991,7 @@
             {
                 "id": 1261,
                 "price": 439000.0,
-                "quantity": 6,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2013,7 +2002,7 @@
             {
                 "id": 1262,
                 "price": 439000.0,
-                "quantity": 3,
+                "quantity": 6,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2079,7 +2068,7 @@
             {
                 "id": 1267,
                 "price": 604000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2112,7 +2101,7 @@
             {
                 "id": 1270,
                 "price": 604000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -2134,7 +2123,7 @@
             {
                 "id": 1271,
                 "price": 499000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2706,7 +2695,7 @@
             {
                 "id": 2100,
                 "price": 729000.0,
-                "quantity": 21,
+                "quantity": 20,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -2783,7 +2772,7 @@
             {
                 "id": 1248,
                 "price": 915000.0,
-                "quantity": 3,
+                "quantity": 2,
                 "in_stock": true,
                 "specifications": {
                     "ram": "24 GB",
@@ -3014,7 +3003,7 @@
             {
                 "id": 304,
                 "price": 285000.0,
-                "quantity": 3,
+                "quantity": 4,
                 "in_stock": true,
                 "specifications": {
                     "ram": "16 GB",
@@ -3124,7 +3113,7 @@
             {
                 "id": 1244,
                 "price": 1710500.0,
-                "quantity": 1,
+                "quantity": 3,
                 "in_stock": true,
                 "specifications": {
                     "ram": "48 GB",

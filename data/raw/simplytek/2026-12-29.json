@@ -176,6 +176,28 @@
         ]
     },
     {
+        "title": "Infinix Smart 20 Smartphone",
+        "brand": "Infinix",
+        "category": "Android",
+        "min_price": 54999.0,
+        "max_price": 54999.0,
+        "in_stock": true,
+        "url": "https://www.simplytek.lk/products/infinix-smart-20-smartphone",
+        "variants": [
+            {
+                "id": "53043398771007",
+                "price": 54999.0,
+                "quantity": 5,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "4 GB",
+                    "storage": "Standard",
+                    "color": "Black"
+                }
+            }
+        ]
+    },
+    {
         "title": "Honor X9D 5G Smartphone",
         "brand": "Other",
         "category": "Android",
@@ -396,21 +418,21 @@
         ]
     },
     {
-        "title": "Infinix Note 60 Smartphone",
+        "title": "Infinix Hot 70 Smartphone",
         "brand": "Infinix",
         "category": "Android",
-        "min_price": 132999.0,
-        "max_price": 132999.0,
+        "min_price": 74999.0,
+        "max_price": 74999.0,
         "in_stock": true,
-        "url": "https://www.simplytek.lk/products/infinix-note-60-smartphone",
+        "url": "https://www.simplytek.lk/products/infinix-hot-70-smartphone",
         "variants": [
             {
-                "id": "52956185985343",
-                "price": 132999.0,
+                "id": "54071908991295",
+                "price": 74999.0,
                 "quantity": 5,
                 "in_stock": true,
                 "specifications": {
-                    "ram": "8 GB",
+                    "ram": "4 GB",
                     "storage": "Standard",
                     "color": "Black"
                 }
@@ -1210,28 +1232,6 @@
         ]
     },
     {
-        "title": "Infinix Smart 20 Smartphone",
-        "brand": "Infinix",
-        "category": "Android",
-        "min_price": 54999.0,
-        "max_price": 54999.0,
-        "in_stock": true,
-        "url": "https://www.simplytek.lk/products/infinix-smart-20-smartphone",
-        "variants": [
-            {
-                "id": "53043398771007",
-                "price": 54999.0,
-                "quantity": 5,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "4 GB",
-                    "storage": "Standard",
-                    "color": "Black"
-                }
-            }
-        ]
-    },
-    {
         "title": "E-Tel T45 Plus Feature Phone",
         "brand": "Other",
         "category": "Android",
@@ -1518,28 +1518,6 @@
         ]
     },
     {
-        "title": "Infinix Hot 70 Smartphone",
-        "brand": "Infinix",
-        "category": "Android",
-        "min_price": 74999.0,
-        "max_price": 74999.0,
-        "in_stock": true,
-        "url": "https://www.simplytek.lk/products/infinix-hot-70-smartphone",
-        "variants": [
-            {
-                "id": "54071908991295",
-                "price": 74999.0,
-                "quantity": 5,
-                "in_stock": true,
-                "specifications": {
-                    "ram": "4 GB",
-                    "storage": "Standard",
-                    "color": "Black"
-                }
-            }
-        ]
-    },
-    {
         "title": "Infinix Note 60 Pro Smartphone (Paninfarina Edition)",
         "brand": "Infinix",
         "category": "Android",
@@ -1579,6 +1557,28 @@
                     "ram": "12 GB",
                     "storage": "Standard",
                     "color": "Purple"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Infinix Note 60 Smartphone",
+        "brand": "Infinix",
+        "category": "Android",
+        "min_price": 132999.0,
+        "max_price": 132999.0,
+        "in_stock": true,
+        "url": "https://www.simplytek.lk/products/infinix-note-60-smartphone",
+        "variants": [
+            {
+                "id": "52956185985343",
+                "price": 132999.0,
+                "quantity": 5,
+                "in_stock": true,
+                "specifications": {
+                    "ram": "8 GB",
+                    "storage": "Standard",
+                    "color": "Black"
                 }
             }
         ]
